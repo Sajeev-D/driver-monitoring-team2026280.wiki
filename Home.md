@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Driver Cognitive State Monitoring — Capstone Wiki</h1>
+<!--StartFragment--><html><head></head><body><h1>Driver Monitoring Capstone Project - Team 2026280</h1>
 <p><strong>One line:</strong> A real-time, fully on-device system that detects drowsiness and distraction in commercial truck drivers from a single camera, and predicts how fatigue is trending over the course of a drive.</p>
 <p><strong>Hard constraint:</strong> No data leaves the vehicle. No internet connection. All inference runs on the edge device, which rules out cloud models and shapes every architectural decision below.</p>
 <hr>
