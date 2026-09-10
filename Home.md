@@ -4,55 +4,6 @@
 <p><strong>One line:</strong> A real-time, fully on-device system that detects drowsiness and distraction in commercial truck drivers from a single camera, and predicts how fatigue is trending over the course of a drive.</p>
 <p><strong>Hard constraint:</strong> No data leaves the vehicle. No internet connection. All inference runs on the edge device, which rules out cloud models and shapes every architectural decision below.</p>
 <hr>
-<h2>Status — updated YYYY-MM-DD</h2>
-<ul>
-<li><strong>Where we are:</strong> [one sentence — e.g. "Front-end landmark pipeline selected and validated on webcam; moving to threshold calibration."]</li>
-<li><strong>In flight this cycle:</strong> [one sentence]</li>
-<li><strong>Blocked / needs a decision:</strong> [one sentence, or "Nothing blocked."]</li>
-</ul>
-<blockquote>
-<p>Next meeting: <a href="https://github.com/Sajeev-D/driver-monitoring-team2026280/wiki/Meeting-1--%E2%80%90-2026%E2%80%9009%E2%80%9017">Meeting 1 — 2026-09-17</a></p>
-</blockquote>
-<hr>
-<h2>Start here</h2>
-
-Page | What's on it
--- | --
-Meeting Log | Agenda and notes for every meeting, newest first
-Decision Log | Every architectural decision, why we made it, what we rejected
-Glossary | PERCLOS, EAR, MAR, KSS, blendshapes, LTCCS — plain-language definitions
-Results | Plots, benchmark numbers, demo clips, with capture conditions
-References | Primary sources, datasets, and papers we're building on
-Repository | Source code
-
-
-<p><strong>Supervisor:</strong> [Name]
-<strong>Meeting cadence:</strong> Biweekly, 1 hour, in person. One cancellation per term available.</p>
-<hr>
-<h2>Open questions</h2>
-<p>Things we know are unresolved. Kept current so nothing quietly rots.</p>
-<ol>
-<li>Verify LTCCS relative-risk figures against the primary FMCSA Analysis Brief — current numbers come from a secondary source.</li>
-<li>Select the drowsiness ground-truth dataset. Candidates: NTHU-DDD, UTA-RLDD, DROZY. Distraction: AUC Distracted Driver Dataset.</li>
-<li>Define the threshold validation methodology for realistic cab lighting and head pose.</li>
-<li>Confirm target edge hardware and measure achievable frame rate on it.</li>
-</ol>
-<hr>
-<h2>Conventions</h2>
-<ul>
-<li>Meeting pages are named <code>YYYY-MM-DD-Meeting-NN</code> and are created <strong>before</strong> the meeting, not after.</li>
-<li>Every meeting page opens with a context refresh and closes with owned action items and due dates.</li>
-<li>Any decision that would be annoying to reverse gets a row on the <a href="https://claude.ai/chat/Decision-Log">Decision Log</a> the same day it's made.</li>
-<li>Results are posted with the date and capture conditions attached, or they aren't reproducible and don't count.</li>
-</ul></body></html><!--EndFragment-->
-</body>
-</html># Driver Cognitive State Monitoring — Capstone Wiki
-
-**One line:** A real-time, fully on-device system that detects drowsiness and distraction in commercial truck drivers from a single camera, and predicts how fatigue is trending over the course of a drive.
-
-**Hard constraint:** No data leaves the vehicle. No internet connection. All inference runs on the edge device, which rules out cloud models and shapes every architectural decision below.
-
----
 
 ## Status — updated YYYY-MM-DD
 
@@ -90,32 +41,6 @@ Existing commercial systems generally stream video off-vehicle for processing, w
 
 ---
 
-## How it works
-
-A single shared vision front-end feeds two lightweight downstream detectors, rather than running two separate deep models.
-
-**Front-end:** MediaPipe Face Landmarker (Tasks API) produces facial landmarks, head pose, and blendshape scores per frame.
-
-**Drowsiness path:** Eye Aspect Ratio (EAR) and Mouth Aspect Ratio (MAR) derived from landmarks, aggregated into a PERCLOS-style proxy over a rolling window, with blendshape scores as a cross-check against landmark noise.
-
-**Distraction path:** Head pose estimation against a calibrated forward-gaze baseline, plus gaze-direction cues from the same landmark set.
-
-**Fatigue trajectory:** Within-session prediction from the detection-score history of the current drive — i.e. is this driver's alertness declining, and how fast. This is deliberately scoped to the current session; we are not attempting across-session biomathematical modelling.
-
-Rationale for the shared front-end and the trajectory scoping is written up on the [[Decision Log](https://claude.ai/chat/Decision-Log)](Decision-Log).
-
----
-
-## Scope boundaries
-
-**In scope:** on-device drowsiness detection, on-device distraction detection, within-session fatigue trajectory prediction, validation under realistic cab lighting and pose conditions.
-
-**Out of scope:** cloud or hybrid inference, driver identification, across-session sleep-debt modelling as a competing implementation, intervention hardware beyond a basic alert.
-
-**Reference, not a deliverable:** The FIPS R package implementation of biomathematical fatigue modelling is used as a benchmark curve to sanity-check our trajectory output. Producing reference curves needs only sleep-history questionnaires, no lab equipment.
-
----
-
 ## Team
 
 | Member | Focus area | Currently owns |
@@ -126,18 +51,6 @@ Rationale for the shared front-end and the trajectory scoping is written up on t
 | [Name] | [e.g. validation + datasets] | [current task] |
 
 **Supervisor:** [Name]
-**Meeting cadence:** Biweekly, 1 hour, in person. One cancellation per term available.
-
----
-
-## Open questions
-
-Things we know are unresolved. Kept current so nothing quietly rots.
-
-1. Verify LTCCS relative-risk figures against the primary FMCSA Analysis Brief — current numbers come from a secondary source.
-2. Select the drowsiness ground-truth dataset. Candidates: NTHU-DDD, UTA-RLDD, DROZY. Distraction: AUC Distracted Driver Dataset.
-3. Define the threshold validation methodology for realistic cab lighting and head pose.
-4. Confirm target edge hardware and measure achievable frame rate on it.
 
 ---
 
