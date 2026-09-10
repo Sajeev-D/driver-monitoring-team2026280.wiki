@@ -147,3 +147,5 @@ Things we know are unresolved. Kept current so nothing quietly rots.
 - Every meeting page opens with a context refresh and closes with owned action items and due dates.
 - Any decision that would be annoying to reverse gets a row on the [[Decision Log](https://claude.ai/chat/Decision-Log)](Decision-Log) the same day it's made.
 - Results are posted with the date and capture conditions attached, or they aren't reproducible and don't count.
+
+[[test]]
