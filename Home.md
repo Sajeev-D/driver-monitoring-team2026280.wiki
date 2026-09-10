@@ -11,7 +11,7 @@
 <li><strong>Blocked / needs a decision:</strong> [one sentence, or "Nothing blocked."]</li>
 </ul>
 <blockquote>
-<p>Next meeting: <a href="https://claude.ai/chat/YYYY-MM-DD-Meeting-NN">Meeting NN — YYYY-MM-DD</a></p>
+<p>Next meeting: <a href="https://github.com/Sajeev-D/driver-monitoring-team2026280/wiki/Meeting-1--%E2%80%90-2026%E2%80%9009%E2%80%9017">Meeting 1 — 2026-09-17</a></p>
 </blockquote>
 <hr>
 <h2>Start here</h2>
