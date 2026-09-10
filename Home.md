@@ -3,7 +3,7 @@
 ## Status — updated 2026-09-10
 
 - **Where we are:** Research stage
-- **In flight this cycle:** Researching drowsiness/distraction methods, scoping
+- **Current focus:** Researching drowsiness/distraction methods, scoping
 - **Blocked / needs a decision:** Nothing blocked
 
 > **Next meeting:** [Meeting 1 — 2026-09-17](2026‐09‐17‐Meeting‐1)
