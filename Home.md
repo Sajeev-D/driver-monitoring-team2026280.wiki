@@ -7,9 +7,9 @@
 
 ## Status — updated YYYY-MM-DD
 
-- **Where we are:** [one sentence — e.g. "Front-end landmark pipeline selected and validated on webcam; moving to threshold calibration."]
-- **In flight this cycle:** [one sentence]
-- **Blocked / needs a decision:** [one sentence, or "Nothing blocked."]
+- **Where we are:** Research stage
+- **In flight this cycle:** Researching drowsiness/distraction methods, scoping
+- **Blocked / needs a decision:** Nothing blocked
 
 > Next meeting: [[Meeting 1 — 2026-09-17](https://github.com/Sajeev-D/driver-monitoring-team2026280/wiki/2026%E2%80%9009%E2%80%9017%E2%80%90Meeting%E2%80%901)](2026-09-17-Meeting-1)
 
