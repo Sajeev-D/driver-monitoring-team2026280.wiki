@@ -10,7 +10,7 @@
 
 ---
 
-## Start here
+## Table of Contents
 
 | Page | What's on it |
 |---|---|
@@ -26,12 +26,12 @@
 
 | Member | UTORid |
 |---|---|
-| [Apurva Agrawal] | [agraw226] |
-| [Sajeev Debnath] | [] 
-| [Christopher Dometita] | [dometita] |
-| [Sally Kim] | [] |
+| Apurva Agrawal | agraw226 |
+| Sajeev Debnath | |
+| Christopher Dometita | dometita |
+| Sally Kim | |
 
-**Supervisor:** [Prof. Jonathan Rose]
+**Supervisor:** Prof. Jonathan Rose
 
 ---
 
