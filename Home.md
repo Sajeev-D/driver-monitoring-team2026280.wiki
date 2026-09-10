@@ -1,7 +1,5 @@
 # Driver Monitoring Capstone Project - Team 2026280
 
----
-
 ## Status — updated 2026-09-10
 
 - **Where we are:** Research stage
