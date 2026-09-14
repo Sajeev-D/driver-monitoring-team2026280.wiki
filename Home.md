@@ -27,7 +27,7 @@
 | Member | UTORid |
 |---|---|
 | Apurva Agrawal | agraw226 |
-| Sajeev Debnath | |
+| Sajeev Debnath | debnat25 |
 | Christopher Dometita | dometita |
 | Sally Kim | |
 
