@@ -1,6 +1,6 @@
 # Driver Monitoring Capstone Project - Team 2026280
 
-## Status — updated 2026-09-10
+## Status — updated 2026-09-14
 
 - **Where we are:** Research stage
 - **Current focus:** Researching drowsiness/distraction methods, scoping
