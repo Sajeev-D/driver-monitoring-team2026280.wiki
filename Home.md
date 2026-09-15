@@ -29,7 +29,7 @@
 | Apurva Agrawal | agraw226 |
 | Sajeev Debnath | debnat25 |
 | Christopher Dometita | dometita |
-| Sally Kim | |
+| Sally Kim | kimseo62 |
 
 **Supervisor:** Prof. Jonathan Rose
 
